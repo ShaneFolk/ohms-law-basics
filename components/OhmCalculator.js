@@ -12,7 +12,7 @@ export default function OhmCalculator() {
   const i = Number(current);
   const r = Number(resistance);
 
-  let message = "Enter any two values to solve for the third.";
+  let message = "Waiting for two values…";
   if (v && i && !r) message = `Resistance = ${(v / i).toFixed(2)} Ω`;
   if (v && r && !i) message = `Current = ${(v / r).toFixed(2)} A`;
   if (i && r && !v) message = `Voltage = ${(i * r).toFixed(2)} V`;
